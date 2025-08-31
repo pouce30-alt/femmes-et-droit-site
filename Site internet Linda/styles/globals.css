@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: 0 0% 0%;
+}
+/* Basic prose tweaks */
+.prose h3 { @apply text-lg; }
+.prose h4 { @apply text-base; }
